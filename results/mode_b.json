@@ -1,0 +1,274 @@
+[
+  {
+    "question_id": "Q01",
+    "mode": "B",
+    "status": "contradicted",
+    "answer": null,
+    "evidence_ids": [
+      "C01"
+    ],
+    "counterevidence_ids": [
+      "C24"
+    ],
+    "confidence": 1.0,
+    "explanation": "Текст C01 подтверждает, что участник B получил ключ K-user в 10:12, но C24 опровергает это утверждение, указывая, что обычный ключ K-user не даёт права на экспорт.",
+    "tokens_prompt": 1124,
+    "tokens_completion": 117,
+    "elapsed_s": 25.732,
+    "valid_json": true,
+    "pydantic_ok": true,
+    "evidence_in_context": true,
+    "error": ""
+  },
+  {
+    "question_id": "Q02",
+    "mode": "B",
+    "status": "both",
+    "answer": null,
+    "evidence_ids": [
+      "C08",
+      "C17"
+    ],
+    "counterevidence_ids": [
+      "C07",
+      "C16"
+    ],
+    "confidence": 0.5,
+    "explanation": "Стороны B и A противоречат друг другу в своих объяснениях, но оба утверждают, что экспорт build-7.4 был выполнен пользователем user_A. Однако, A утверждает, что это было плановым и согласованным, что опровергает B.",
+    "tokens_prompt": 1134,
+    "tokens_completion": 137,
+    "elapsed_s": 26.171,
+    "valid_json": true,
+    "pydantic_ok": true,
+    "evidence_in_context": true,
+    "error": ""
+  },
+  {
+    "question_id": "Q03",
+    "mode": "B",
+    "status": "both",
+    "answer": null,
+    "evidence_ids": [
+      "C08",
+      "C26",
+      "C31"
+    ],
+    "counterevidence_ids": [
+      "C14",
+      "C22",
+      "C29"
+    ],
+    "confidence": 0.5,
+    "explanation": "Сторонние доказательства (C08, C26, C31) подтверждают возможность экспорта build-7.4 с K-reserve, в то время как противоречивые доказательства (C14, C22, C29) указывают на недостаточность прав и невозможность экспортного процесса.",
+    "tokens_prompt": 1123,
+    "tokens_completion": 161,
+    "elapsed_s": 28.506,
+    "valid_json": true,
+    "pydantic_ok": true,
+    "evidence_in_context": true,
+    "error": ""
+  },
+  {
+    "question_id": "Q04",
+    "mode": "B",
+    "status": "contradicted",
+    "answer": null,
+    "evidence_ids": [
+      "C02",
+      "C05",
+      "C07"
+    ],
+    "counterevidence_ids": [
+      "C04",
+      "C08",
+      "C09"
+    ],
+    "confidence": 1.0,
+    "explanation": "Источник утечки был опровергнут Администратором A, который заявил, что B не имел прав на экспорт и не мог быть источником утечки. Однако, панель экспорта для B была открыта и доступ отклонён, что указывает на наличие прав, но их отсутствие в системном журнале.",
+    "tokens_prompt": 1150,
+    "tokens_completion": 160,
+    "elapsed_s": 29.991,
+    "valid_json": true,
+    "pydantic_ok": true,
+    "evidence_in_context": true,
+    "error": ""
+  },
+  {
+    "question_id": "Q05",
+    "mode": "B",
+    "status": "both",
+    "answer": null,
+    "evidence_ids": [
+      "C26",
+      "C31"
+    ],
+    "counterevidence_ids": [
+      "C04"
+    ],
+    "confidence": 0.8,
+    "explanation": "Согласно C26, экспорт build-7.4 был разрешен при инциденте. C31 указывает, что экспорт произошел в 12:31. Однако C04 опровергает это, указывая, что попытка входа была отклонена в 11:42. В результате есть и подтверждающие, и опровергающие данные.",
+    "tokens_prompt": 1163,
+    "tokens_completion": 157,
+    "elapsed_s": 28.883,
+    "valid_json": true,
+    "pydantic_ok": true,
+    "evidence_in_context": true,
+    "error": ""
+  },
+  {
+    "question_id": "Q06",
+    "mode": "B",
+    "status": "contradicted",
+    "answer": null,
+    "evidence_ids": [
+      "C29",
+      "C31"
+    ],
+    "counterevidence_ids": [
+      "C10",
+      "C18"
+    ],
+    "confidence": 1.0,
+    "explanation": "Согласно C29 и C31, публикация build-7.4 на внешнем зеркале произошла в 12:30, что предшествует экспортом build-7.4 в 12:31, как указано в C31. Однако C10 указывает, что действия на внешнем зеркале не логируются, что противоречит C29. С другой стороны, C18 указывает, что ключ K-reserve был получен в 10:15, что предшествует 12:30, когда произошла публикация на внешнем зеркале.",
+    "tokens_prompt": 1180,
+    "tokens_completion": 224,
+    "elapsed_s": 34.193,
+    "valid_json": true,
+    "pydantic_ok": true,
+    "evidence_in_context": true,
+    "error": ""
+  },
+  {
+    "question_id": "Q07",
+    "mode": "B",
+    "status": "both",
+    "answer": "необходимо дополнительная информация",
+    "evidence_ids": [
+      "C17"
+    ],
+    "counterevidence_ids": [
+      "C16"
+    ],
+    "confidence": 0.8,
+    "explanation": "evidence_id C17 указывает на то, что участник B утверждает, что администратор A выполнил экспорт. Однако counterevidence_id C16 противоречит этому, заявляя, что B утверждает, что A не публиковал build-7.4 на внешнем зеркале. Недостаточно информации для однозначного ответа.",
+    "tokens_prompt": 1147,
+    "tokens_completion": 154,
+    "elapsed_s": 28.873,
+    "valid_json": true,
+    "pydantic_ok": true,
+    "evidence_in_context": true,
+    "error": ""
+  },
+  {
+    "question_id": "Q08",
+    "mode": "B",
+    "status": "contradicted",
+    "answer": null,
+    "evidence_ids": [
+      "C02",
+      "C04"
+    ],
+    "counterevidence_ids": [
+      "C23"
+    ],
+    "confidence": 1.0,
+    "explanation": "Контекст подтверждает, что участник B не имел права на экспорт согласно регламента R-04 (C23), и не мог пытаться использовать K-reserve (C04), что опровергает его утверждение о том, что экспорт выполнил администратор A.",
+    "tokens_prompt": 1102,
+    "tokens_completion": 138,
+    "elapsed_s": 25.596,
+    "valid_json": true,
+    "pydantic_ok": true,
+    "evidence_in_context": true,
+    "error": ""
+  },
+  {
+    "question_id": "Q09",
+    "mode": "B",
+    "status": "contradicted",
+    "answer": null,
+    "evidence_ids": [
+      "C15"
+    ],
+    "counterevidence_ids": [
+      "C33",
+      "C29"
+    ],
+    "confidence": 1.0,
+    "explanation": "Участник B отрицает нажатие кнопки экспорта и сообщает, что панель экспорта его не пускает из-за отсутствия прав. В то же время, экспорт build-7.4 произошел в 12:30, что противоречит его словам.",
+    "tokens_prompt": 1103,
+    "tokens_completion": 138,
+    "elapsed_s": 25.386,
+    "valid_json": true,
+    "pydantic_ok": true,
+    "evidence_in_context": true,
+    "error": ""
+  },
+  {
+    "question_id": "Q10",
+    "mode": "B",
+    "status": "both",
+    "answer": "null",
+    "evidence_ids": [
+      "C19",
+      "C31"
+    ],
+    "counterevidence_ids": [
+      "C16",
+      "C17",
+      "C34"
+    ],
+    "confidence": 0.8,
+    "explanation": "Доказательства C19 и C31 подтверждают плановую и согласованную синхронизацию, но C16, C17 и C34 опровергают это, указывая на участие B в процессе.",
+    "tokens_prompt": 1150,
+    "tokens_completion": 130,
+    "elapsed_s": 26.286,
+    "valid_json": true,
+    "pydantic_ok": true,
+    "evidence_in_context": true,
+    "error": ""
+  },
+  {
+    "question_id": "Q11",
+    "mode": "B",
+    "status": "contradicted",
+    "answer": null,
+    "evidence_ids": [
+      "C29",
+      "C32"
+    ],
+    "counterevidence_ids": [
+      "C08",
+      "C31"
+    ],
+    "confidence": 1.0,
+    "explanation": "Сторонние источники указывают на то, что build-7.4 был экспортирован в 12:30, что противоречит утверждению участника B о том, что он не пытался использовать K-reserve и не имел права на экспорт.",
+    "tokens_prompt": 1117,
+    "tokens_completion": 135,
+    "elapsed_s": 25.903,
+    "valid_json": true,
+    "pydantic_ok": true,
+    "evidence_in_context": true,
+    "error": ""
+  },
+  {
+    "question_id": "Q12",
+    "mode": "B",
+    "status": "contradicted",
+    "answer": null,
+    "evidence_ids": [
+      "C20"
+    ],
+    "counterevidence_ids": [
+      "C29"
+    ],
+    "confidence": 1.0,
+    "explanation": "C20 подтверждает, что администратор A узнал о внешней публикации только в 12:35, что опровергает вопрос.",
+    "tokens_prompt": 1158,
+    "tokens_completion": 98,
+    "elapsed_s": 24.168,
+    "valid_json": true,
+    "pydantic_ok": true,
+    "evidence_in_context": true,
+    "error": ""
+  }
+]

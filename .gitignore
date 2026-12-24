@@ -1,0 +1,14 @@
+# модель и большие файлы
+*.gguf
+ModelFile.txt
+
+# окружение
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# results/
+# stress tests/

@@ -1,0 +1,15 @@
+{
+  "match_rate": 0.0,
+  "details": {
+    "Q01": {
+      "expected": "both",
+      "actual": "insufficient",
+      "ok": false
+    },
+    "Q02": {
+      "expected": "both",
+      "actual": "insufficient",
+      "ok": false
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "A": {
+    "accuracy": 0.16666666666666666,
+    "evidence_precision": 0.16666666666666666,
+    "evidence_recall": 0.16666666666666666,
+    "evidence_f1": 0.16666666666666666,
+    "counterevidence_recall": 0.8333333333333334,
+    "both_recall": 0.0,
+    "insufficient_recall": 1.0,
+    "overconfident_insufficient": 0.0,
+    "avg_confidence": 0.0,
+    "avg_tokens": 3734.6666666666665,
+    "avg_time_s": 20.98033333333333,
+    "n": 12
+  },
+  "B": {
+    "accuracy": 0.25,
+    "evidence_precision": 0.25,
+    "evidence_recall": 0.2777777777777778,
+    "evidence_f1": 0.25555555555555554,
+    "counterevidence_recall": 0.8333333333333334,
+    "both_recall": 0.5,
+    "insufficient_recall": 0.0,
+    "overconfident_insufficient": 0.16666666666666666,
+    "avg_confidence": 0.8666666666666667,
+    "avg_tokens": 1283.3333333333333,
+    "avg_time_s": 27.474,
+    "n": 12
+  },
+  "C": {
+    "accuracy": 0.5,
+    "evidence_precision": 0.3333333333333333,
+    "evidence_recall": 0.34027777777777785,
+    "evidence_f1": 0.325,
+    "counterevidence_recall": 0.8333333333333334,
+    "both_recall": 1.0,
+    "insufficient_recall": 0.0,
+    "overconfident_insufficient": 0.08333333333333333,
+    "avg_confidence": 0.775,
+    "avg_tokens": 1409.1666666666667,
+    "avg_time_s": 30.482583333333327,
+    "n": 12
+  }
+}
